@@ -382,7 +382,6 @@ footer svg{width:120px;height:auto;display:block;margin:0 auto 6px}
     <div class="nav-links">
       <a href="#days">Itinerary</a>
       <a href="#map">Map</a>
-      <a href="#sos">Emergency</a>
     </div>
   </div>
 </nav>
@@ -484,28 +483,6 @@ footer svg{width:120px;height:auto;display:block;margin:0 auto 6px}
   </div>
 </section>
 
-<!-- ============ SOS ============ -->
-<section id="sos">
-  <h2 class="sec-title">
-    <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#CFE4EE" stroke="#3F4549" stroke-width="3"/><path d="M20 13 H28 V20 H35 V28 H28 V35 H20 V28 H13 V20 H20 Z" fill="#FBFCFB" stroke="#3F4549" stroke-width="3" stroke-linejoin="round"/></svg>
-    Emergency
-  </h2>
-  <div class="life-list">
-    <article class="card life">
-      <h3>Call 911 first</h3>
-      <p>For danger or a medical emergency, <b>call <a href="tel:911">911</a></b>, then contact the Taiwan office below.</p>
-    </article>
-    <article class="card life">
-      <h3>Taiwan office in New York (TECO)</h3>
-      <div class="life-place"><span>1 E 42nd St, New York, NY 10017</span><a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=1%20E%2042nd%20St%2C%20New%20York%2C%20NY%2010017" target="_blank" rel="noopener" aria-label="Google Maps" title="Google Maps">📍</a></div>
-      <ul>
-        <li>Emergency line: <b><a href="tel:+19177434546">+1-917-743-4546</a></b></li>
-        <li>Main line: <a href="tel:+12123177300">+1-212-317-7300</a></li>
-      </ul>
-    </article>
-  </div>
-</section>
-
 </main>
 
 
@@ -515,7 +492,7 @@ footer svg{width:120px;height:auto;display:block;margin:0 auto 6px}
   "use strict";
 
   /* bump this on every update */
-  var UPDATED = "2026-12-23 20:22";
+  var UPDATED = "2026-12-22 22:35";
   document.getElementById("stamp").textContent = "updated " + UPDATED;
   var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -709,7 +686,7 @@ footer svg{width:120px;height:auto;display:block;margin:0 auto 6px}
   })();
 
   /* home + itinerary only */
-  var PAGES = ["map", "sos"];
+  var PAGES = ["map"];
   function route(){
     var h = location.hash.slice(1);
     var page = h.indexOf("spot-") === 0 ? "spots" : (PAGES.indexOf(h) >= 0 ? h : "home");
